@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#5D737E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Workout Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header with Tab Navigation -->
+  <header class="header">
+    <h1 class="app-title">Workout Tracker</h1>
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="tab-plan">Full Plan</button>
+      <button class="tab-btn" data-tab="tab-quick">Quick View</button>
+      <button class="tab-btn" data-tab="tab-tracker">Track Weights</button>
+    </nav>
+  </header>
+
+  <!-- Tab 1: Detailed Plan -->
+  <main id="tab-plan" class="tab-content active">
+    <div id="plan-content">
+      <!-- Content rendered by JavaScript -->
+    </div>
+  </main>
+
+  <!-- Tab 2: Quick Reference -->
+  <main id="tab-quick" class="tab-content">
+    <div id="quick-content">
+      <!-- Content rendered by JavaScript -->
+    </div>
+  </main>
+
+  <!-- Tab 3: Weight Tracker -->
+  <main id="tab-tracker" class="tab-content">
+    <div id="tracker-content">
+      <!-- Content rendered by JavaScript -->
+    </div>
+  </main>
+
+  <!-- Load data first, then app logic -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
